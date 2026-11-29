@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -95,6 +95,12 @@
         border-radius: 8px;
         border: 1px solid #c5e1a5;
       }
+      #result p {
+        white-space: pre-wrap;
+        line-height: 1.7;
+        font-weight: normal;
+      }
+      
       #downloadButton {
         background-color: #e74c3c;
       }
@@ -137,17 +143,556 @@
         color: #3498db;
         margin-right: 15px;
       }
+      /* Authentication Interface */
+      #authSection {
+        background-color: #ffffff;
+        padding: 30px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        text-align: center;
+      }
+      #authSection input {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px;
+        margin: 15px 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 16px;
+      }
+      #authSection p button {
+        display: inline;
+        width: auto;
+        padding: 5px 10px;
+        margin: 0;
+        background: none;
+        color: #3498db;
+      }
+      #authSection p button:hover {
+        color: #21618c;
+        background: none;
+      }
+      #authMessage {
+        font-weight: bold;
+      }
+      /* Dashboard Header */
+      .app-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        flex-wrap: wrap;
+      }
+
+      .app-header h1 {
+        margin: 0;
+      }
+
+      .logout-button {
+        width: auto;
+        padding: 8px 18px;
+        margin: 0;
+      }
+
+      /* Add New Plant Section */
+      #addPlantSection {
+        margin: 25px 0;
+        padding: 20px;
+        background-color: #ffffff;
+        border: 1px solid #dcebd3;
+        border-radius: 8px;
+      }
+
+      #addPlantSection h2 {
+        margin-top: 0;
+        color: #2c3e50;
+      }
+
+      .plant-selection {
+        margin: 20px 0;
+      }
+
+      .plant-selection label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #2c3e50;
+      }
+
+      .plant-selection select {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 16px;
+        background-color: #fff;
+      }
+
+      #addPlantForm input,
+      #addPlantForm textarea {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px;
+        margin: 15px 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 16px;
+      }
+
+      #addPlantForm textarea {
+        min-height: 100px;
+        resize: vertical;
+      }
+
+      #addPlantMessage {
+        font-weight: bold;
+      }
+
+      /* Edit Plant Section */
+      #editPlantSection {
+        margin: 25px 0;
+        padding: 20px;
+        background-color: #eef6ff;
+        border: 1px solid #c8def5;
+        border-radius: 8px;
+      }
+
+      #editPlantSection h2 {
+        margin-top: 0;
+        color: #2c3e50;
+      }
+
+      #editPlantForm input,
+      #editPlantForm textarea {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px;
+        margin: 15px 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 16px;
+      }
+
+      #editPlantForm textarea {
+        min-height: 100px;
+        resize: vertical;
+      }
+
+      #editPlantMessage {
+        font-weight: bold;
+      }
+
+      /* Saved Plants Section */
+      #savedPlantsSection {
+        margin: 25px 0;
+        padding: 20px;
+        background-color: #f8fbf5;
+        border: 1px solid #dcebd3;
+        border-radius: 8px;
+      }
+
+      #savedPlantsSection h2 {
+        margin-top: 0;
+        color: #2c3e50;
+      }
+
+      #savedPlantsList {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+      }
+
+      .plant-card {
+        background-color: #ffffff;
+        padding: 15px;
+        border: 1px solid #dcebd3;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+      }
+
+      .plant-card h3 {
+        margin-top: 0;
+        color: #2c3e50;
+      }
+
+      .plant-card p {
+        margin-bottom: 8px;
+        color: #555;
+      }
+
+      .analysis-history {
+        margin-top: 15px;
+      }
+
+      .analysis-history-card {
+        margin-top: 12px;
+        padding: 15px;
+        background-color: #f5f9f5;
+        border: 1px solid #d5e5d5;
+        border-radius: 6px;
+      }
+
+      .analysis-history-card h4 {
+        margin-bottom: 10px;
+        color: #2c3e50;
+      }
+
+      .analysis-history-card p {
+        white-space: pre-wrap;
+        line-height: 1.6;
+      }
+
+      .analysis-history-image {
+        display: block;
+        width: 100%;
+        max-width: 300px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin: 10px 0 15px;
+      }
+
+      .delete-plant-button {
+        background-color: #e74c3c;
+        color: white;
+        padding: 8px 14px;
+        margin-top: 10px;
+        width: auto;
+      }
+
+      .edit-plant-button {
+        background-color: #3498db;
+        color: white;
+        padding: 8px 14px;
+        margin-top: 10px;
+        margin-right: 8px;
+        width: auto;
+      }
+
+      .edit-plant-button:hover {
+        background-color: #21618c;
+      }
+
+      .delete-plant-button:hover {
+        background-color: #c0392b;
+      }
+
+      /* Plant Care Dashboard */
+      #plantCareSection {
+        margin: 25px 0;
+        padding: 25px;
+        background-color: #f3f8f1;
+        border: 1px solid #d5e5d0;
+        border-radius: 12px;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+      }
+
+      #plantCareSection h2 {
+        margin-top: 0;
+        margin-bottom: 20px;
+        color: #285943;
+        font-size: 24px;
+      }
+
+      #plantCareForm {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+
+      #plantCareForm > div {
+        display: flex;
+        flex-direction: column;
+      }
+
+      #plantCareForm label {
+        margin-bottom: 8px;
+        color: #365c45;
+        font-weight: 600;
+      }
+
+      #plantCareForm input,
+      #plantCareForm select {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px;
+        border: 1px solid #cbd9c7;
+        border-radius: 7px;
+        background-color: #ffffff;
+        font-size: 15px;
+        color: #333;
+        transition:
+          border-color 0.3s,
+          box-shadow 0.3s;
+      }
+
+      #plantCareForm input:focus,
+      #plantCareForm select:focus {
+        outline: none;
+        border-color: #4b9466;
+        box-shadow: 0 0 0 3px rgba(75, 148, 102, 0.15);
+      }
+
+      #plantCareForm button {
+        grid-column: 1 / -1;
+        margin-top: 5px;
+        background-color: #368653;
+        border-radius: 7px;
+        transition:
+          background-color 0.3s,
+          transform 0.2s;
+      }
+
+      #plantCareForm button:hover {
+        background-color: #286b40;
+        transform: translateY(-1px);
+      }
+
+      #plantCareMessage {
+        grid-column: 1 / -1;
+        margin: 0;
+        text-align: center;
+        font-weight: 600;
+      }
+
+      /* Responsive Plant Care Dashboard */
+      @media (max-width: 600px) {
+        #plantCareSection {
+          padding: 18px;
+        }
+
+        #plantCareSection h2 {
+          font-size: 21px;
+        }
+
+        #plantCareForm {
+          grid-template-columns: 1fr;
+          gap: 14px;
+        }
+
+        #plantCareForm button,
+        #plantCareMessage {
+          grid-column: 1;
+        }
+      }
     </style>
   </head>
   <body>
-    <div class="container">
-      <h1>
-        <i class="fas fa-leaf"></i> PlantScan: Advanced Plant Analysis Tool
-      </h1>
+    <!-- Authentication Interface will go here -->
+    <div id="authSection">
+      <h1><i class="fas fa-leaf"></i> PlantScan</h1>
+      <p>Sign in to access your plant analysis dashboard.</p>
+
+      <div id="loginSection">
+        <h2>Login</h2>
+
+        <form id="loginForm">
+          <input
+            type="email"
+            id="loginEmail"
+            placeholder="Email address"
+            required
+          />
+
+          <input
+            type="password"
+            id="loginPassword"
+            placeholder="Password"
+            required
+          />
+
+          <button type="submit">Login</button>
+        </form>
+
+        <p>
+          Don't have an account?
+          <button type="button" id="showRegister">Register</button>
+        </p>
+      </div>
+
+      <div id="registerSection" style="display: none">
+        <h2>Create Account</h2>
+
+        <form id="registerForm">
+          <input
+            type="text"
+            id="registerName"
+            placeholder="Your name"
+            required
+          />
+
+          <input
+            type="email"
+            id="registerEmail"
+            placeholder="Email address"
+            required
+          />
+
+          <input
+            type="password"
+            id="registerPassword"
+            placeholder="Password (minimum 8 characters)"
+            required
+            minlength="8"
+          />
+
+          <button type="submit">Create Account</button>
+        </form>
+
+        <p>
+          Already have an account?
+          <button type="button" id="showLogin">Login</button>
+        </p>
+      </div>
+
+      <p id="authMessage"></p>
+    </div>
+
+    <div id="appSection" class="container" style="display: none">
+      <div class="app-header">
+        <h1>
+          <i class="fas fa-leaf"></i> PlantScan: Advanced Plant Analysis Tool
+        </h1>
+        <button type="button" id="logoutButton" class="logout-button">
+          Logout
+        </button>
+      </div>
       <p class="description">
         Upload an image of a plant to receive a detailed analysis of its
         species, health, and care recommendations.
       </p>
+
+      <!-- Add New Plant Section -->
+      <section id="addPlantSection">
+        <h2>Add a New Plant</h2>
+
+        <form id="addPlantForm">
+          <input
+            type="text"
+            id="plantNickname"
+            placeholder="Plant name (e.g. My Red Rose)"
+            required
+          />
+
+          <input
+            type="text"
+            id="plantSpecies"
+            placeholder="Plant species (optional)"
+          />
+
+          <textarea
+            id="plantNotes"
+            placeholder="Add notes about your plant (optional)"
+          ></textarea>
+
+          <button type="submit">Save Plant</button>
+        </form>
+
+        <p id="addPlantMessage"></p>
+      </section>
+
+      <!-- Edit Plant Section -->
+      <section id="editPlantSection" style="display: none">
+        <h2>Edit Plant</h2>
+
+        <form id="editPlantForm">
+          <input type="hidden" id="editPlantId" />
+
+          <input
+            type="text"
+            id="editPlantNickname"
+            placeholder="Plant name"
+            required
+          />
+
+          <input
+            type="text"
+            id="editPlantSpecies"
+            placeholder="Plant species"
+          />
+
+          <textarea id="editPlantNotes" placeholder="Plant notes"></textarea>
+
+          <button type="submit">Update Plant</button>
+          <button type="button" id="cancelEditButton">Cancel</button>
+        </form>
+
+        <p id="editPlantMessage"></p>
+      </section>
+
+      <!-- Saved Plants Section -->
+      <section id="savedPlantsSection">
+        <h2>My Saved Plants</h2>
+        <div id="savedPlantsList">
+          <p>Loading your saved plants...</p>
+        </div>
+      </section>
+
+      <!-- Plant Care Section -->
+      <section id="plantCareSection">
+        <h2>Plant Care Dashboard</h2>
+
+        <form id="plantCareForm">
+          <div>
+            <label for="carePlantSelect">Select Plant:</label>
+            <select id="carePlantSelect" required>
+              <option value="">-- Select a saved plant --</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="wateringInterval">Watering Interval (days):</label>
+            <input
+              type="number"
+              id="wateringInterval"
+              min="1"
+              value="7"
+              required
+            />
+          </div>
+
+          <div>
+            <label for="lastWatered">Last Watered:</label>
+            <input type="date" id="lastWatered" />
+          </div>
+
+          <div>
+            <label for="sunlight">Sunlight Requirement:</label>
+            <select id="sunlight" required>
+              <option value="Low">Low</option>
+              <option value="Indirect" selected>Indirect</option>
+              <option value="Direct">Direct</option>
+              <option value="Partial">Partial</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="fertilizingInterval"
+              >Fertilizing Interval (days):</label
+            >
+            <input
+              type="number"
+              id="fertilizingInterval"
+              min="1"
+              value="30"
+              required
+            />
+          </div>
+
+          <div>
+            <label for="lastFertilized">Last Fertilized:</label>
+            <input type="date" id="lastFertilized" />
+          </div>
+
+          <button type="submit">Save Care Details</button>
+
+          <p id="plantCareMessage"></p>
+        </form>
+      </section>
 
       <h2>How to Use</h2>
       <div class="cards">
@@ -168,6 +713,12 @@
         </div>
       </div>
 
+      <div class="plant-selection">
+        <label for="analysisPlantSelect">Select a plant to analyze:</label>
+        <select id="analysisPlantSelect" required>
+          <option value="">-- Select a saved plant --</option>
+        </select>
+      </div>
       <form id="uploadForm" enctype="multipart/form-data">
         <div class="upload-area" id="dropArea">
           <i class="fas fa-cloud-upload-alt upload-icon"></i>
@@ -216,6 +767,554 @@
     </div>
 
     <script>
+      // Authentication elements
+      const authMessage = document.getElementById("authMessage");
+
+      const loginSection = document.getElementById("loginSection");
+      const registerSection = document.getElementById("registerSection");
+
+      const showRegister = document.getElementById("showRegister");
+      const showLogin = document.getElementById("showLogin");
+
+      // Switch to Registration form
+      showRegister.addEventListener("click", () => {
+        loginSection.style.display = "none";
+        registerSection.style.display = "block";
+        authMessage.textContent = "";
+      });
+
+      // Switch to Login form
+      showLogin.addEventListener("click", () => {
+        registerSection.style.display = "none";
+        loginSection.style.display = "block";
+        authMessage.textContent = "";
+      });
+
+      // Registration
+      document
+        .getElementById("registerForm")
+        .addEventListener("submit", async (e) => {
+          e.preventDefault();
+
+          const name = document.getElementById("registerName").value;
+          const email = document.getElementById("registerEmail").value;
+          const password = document.getElementById("registerPassword").value;
+
+          try {
+            const response = await fetch("/api/auth/register", {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify({ name, email, password }),
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+              throw new Error(data.message || "Registration failed.");
+            }
+
+            authMessage.textContent = data.message;
+            authMessage.style.color = "green";
+
+            document.getElementById("registerForm").reset();
+            document.getElementById("loginEmail").value = email;
+
+            registerSection.style.display = "none";
+            loginSection.style.display = "block";
+          } catch (error) {
+            authMessage.textContent = error.message;
+            authMessage.style.color = "red";
+          }
+        });
+
+      // Login
+      document
+        .getElementById("loginForm")
+        .addEventListener("submit", async (e) => {
+          e.preventDefault();
+
+          const email = document.getElementById("loginEmail").value;
+          const password = document.getElementById("loginPassword").value;
+
+          try {
+            const response = await fetch("/api/auth/login", {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify({ email, password }),
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+              throw new Error(data.message || "Login failed.");
+            }
+
+            localStorage.setItem("token", data.token);
+
+            document.getElementById("authSection").style.display = "none";
+            document.getElementById("appSection").style.display = "block";
+
+            await loadSavedPlants();
+
+            authMessage.textContent = data.message;
+            authMessage.style.color = "green";
+          } catch (error) {
+            authMessage.textContent = error.message;
+            authMessage.style.color = "red";
+          }
+        });
+
+      async function checkLoginStatus() {
+        const token = localStorage.getItem("token");
+
+        if (!token) return;
+
+        try {
+          const response = await fetch("/api/auth/me", {
+            headers: {
+              Authorization: `Bearer ${token}`,
+            },
+          });
+
+          if (!response.ok) {
+            localStorage.removeItem("token");
+            return;
+          }
+
+          document.getElementById("authSection").style.display = "none";
+          document.getElementById("appSection").style.display = "block";
+
+          await loadSavedPlants();
+        } catch (error) {
+          console.error("Authentication check failed:", error);
+        }
+      }
+
+      async function loadSavedPlants() {
+        const token = localStorage.getItem("token");
+        const savedPlantsList = document.getElementById("savedPlantsList");
+
+        try {
+          const response = await fetch("/api/plants", {
+            headers: {
+              Authorization: `Bearer ${token}`,
+            },
+          });
+
+          const data = await response.json();
+
+          if (!response.ok) {
+            throw new Error(data.message || "Unable to load saved plants.");
+          }
+
+          savedPlantsList.innerHTML = "";
+
+          const plantSelect = document.getElementById("analysisPlantSelect");
+
+          plantSelect.innerHTML =
+            '<option value="">-- Select a saved plant --</option>';
+
+          data.plants.forEach((plant) => {
+            const option = document.createElement("option");
+            option.value = plant._id;
+            option.textContent =
+              plant.nickname || plant.species || "Unnamed Plant";
+            plantSelect.appendChild(option);
+          });
+
+          const carePlantSelect = document.getElementById("carePlantSelect");
+
+          carePlantSelect.innerHTML =
+            '<option value="">-- Select a saved plant --</option>';
+
+          data.plants.forEach((plant) => {
+            const option = document.createElement("option");
+            option.value = plant._id;
+            option.textContent =
+              plant.nickname || plant.species || "Unnamed Plant";
+
+            carePlantSelect.appendChild(option);
+          });
+
+          if (data.plants.length === 0) {
+            savedPlantsList.textContent = "You haven't saved any plants yet.";
+            return;
+          }
+
+          data.plants.forEach((plant) => {
+            const plantCard = document.createElement("div");
+            const historyContainer = document.createElement("div");
+            historyContainer.className = "analysis-history";
+            plantCard.className = "plant-card";
+
+            const name = document.createElement("h3");
+            name.textContent =
+              plant.nickname || plant.species || "Unnamed Plant";
+
+            const species = document.createElement("p");
+            species.textContent = `Species: ${plant.species || "Unknown"}`;
+
+            const notes = document.createElement("p");
+            notes.textContent = `Notes: ${plant.notes || "No notes available."}`;
+
+            const deleteButton = document.createElement("button");
+            deleteButton.textContent = "Delete";
+            deleteButton.className = "delete-plant-button";
+            deleteButton.type = "button";
+
+            const historyButton = document.createElement("button");
+            historyButton.textContent = "View Analysis History";
+            historyButton.className = "history-button";
+            historyButton.type = "button";
+
+            historyContainer.style.display = "none";
+
+            const editButton = document.createElement("button");
+            editButton.textContent = "Edit";
+            editButton.className = "edit-plant-button";
+            editButton.type = "button";
+
+            plantCard.append(
+              name,
+              species,
+              notes,
+              historyButton,
+              historyContainer,
+              editButton,
+              deleteButton,
+            );
+
+            historyButton.addEventListener("click", async () => {
+              if (historyContainer.style.display === "block") {
+                historyContainer.style.display = "none";
+                historyButton.textContent = "View Analysis History";
+                return;
+              }
+
+              historyContainer.style.display = "block";
+              historyButton.textContent = "Hide Analysis History";
+              const token = localStorage.getItem("token");
+
+              try {
+                const response = await fetch(`/api/analyses/${plant._id}`, {
+                  headers: {
+                    Authorization: `Bearer ${token}`,
+                  },
+                });
+
+                const data = await response.json();
+
+                if (!response.ok) {
+                  throw new Error(
+                    data.message || "Unable to load analysis history.",
+                  );
+                }
+
+                historyContainer.innerHTML = "";
+
+                if (data.analyses.length === 0) {
+                  historyContainer.textContent = "No analysis history found.";
+                  return;
+                }
+
+                data.analyses.forEach((analysis) => {
+                  const analysisCard = document.createElement("div");
+                  analysisCard.className = "analysis-history-card";
+
+                  const date = document.createElement("h4");
+                  date.textContent = new Date(
+                    analysis.createdAt,
+                  ).toLocaleString();
+
+                  const result = document.createElement("p");
+                  result.textContent = analysis.analysisResult;
+
+                  const image = document.createElement("img");
+                  image.src = analysis.image;
+                  image.alt = "Plant image used for this analysis";
+                  image.className = "analysis-history-image";
+
+                  analysisCard.append(date, image, result);
+                  historyContainer.appendChild(analysisCard);
+                });
+              } catch (error) {
+                historyContainer.textContent = error.message;
+              }
+            });
+
+            editButton.addEventListener("click", () => {
+              document.getElementById("editPlantId").value = plant._id;
+
+              document.getElementById("editPlantNickname").value =
+                plant.nickname || "";
+
+              document.getElementById("editPlantSpecies").value =
+                plant.species || "";
+
+              document.getElementById("editPlantNotes").value =
+                plant.notes || "";
+
+              document.getElementById("editPlantMessage").textContent = "";
+
+              const editSection = document.getElementById("editPlantSection");
+
+              editSection.style.display = "block";
+              editSection.scrollIntoView({ behavior: "smooth" });
+            });
+
+            deleteButton.addEventListener("click", async () => {
+              const confirmed = confirm(
+                `Are you sure you want to delete "${plant.nickname}"?`,
+              );
+
+              if (!confirmed) return;
+
+              const token = localStorage.getItem("token");
+
+              try {
+                const response = await fetch(`/api/plants/${plant._id}`, {
+                  method: "DELETE",
+                  headers: {
+                    Authorization: `Bearer ${token}`,
+                  },
+                });
+
+                const data = await response.json();
+
+                if (!response.ok) {
+                  throw new Error(data.message || "Unable to delete plant.");
+                }
+
+                await loadSavedPlants();
+              } catch (error) {
+                alert(error.message);
+              }
+            });
+
+            savedPlantsList.appendChild(plantCard);
+          });
+        } catch (error) {
+          savedPlantsList.textContent = error.message;
+        }
+      }
+
+      async function loadPlantCareDetails(plantId) {
+        const token = localStorage.getItem("token");
+
+        try {
+          const response = await fetch("/api/plants", {
+            headers: {
+              Authorization: `Bearer ${token}`,
+            },
+          });
+
+          const data = await response.json();
+
+          if (!response.ok) {
+            throw new Error("Unable to load plant details.");
+          }
+
+          const plant = data.plants.find((item) => item._id === plantId);
+
+          if (!plant) return;
+
+          document.getElementById("wateringInterval").value =
+            plant.wateringInterval ?? 7;
+
+          document.getElementById("lastWatered").value = plant.lastWatered
+            ? new Date(plant.lastWatered).toISOString().split("T")[0]
+            : "";
+
+          document.getElementById("sunlight").value =
+            plant.sunlight || "Indirect";
+
+          document.getElementById("fertilizingInterval").value =
+            plant.fertilizingInterval ?? 30;
+
+          document.getElementById("lastFertilized").value = plant.lastFertilized
+            ? new Date(plant.lastFertilized).toISOString().split("T")[0]
+            : "";
+        } catch (error) {
+          document.getElementById("plantCareMessage").textContent =
+            error.message;
+        }
+      }
+
+      document
+        .getElementById("carePlantSelect")
+        .addEventListener("change", (event) => {
+          const plantId = event.target.value;
+
+          if (!plantId) {
+            document.getElementById("plantCareForm").reset();
+            return;
+          }
+
+          loadPlantCareDetails(plantId);
+        });
+
+      document
+        .getElementById("plantCareForm")
+        .addEventListener("submit", async (event) => {
+          event.preventDefault();
+
+          const plantId = document.getElementById("carePlantSelect").value;
+          const token = localStorage.getItem("token");
+
+          const careDetails = {
+            wateringInterval: Number(
+              document.getElementById("wateringInterval").value,
+            ),
+            lastWatered: document.getElementById("lastWatered").value || null,
+            sunlight: document.getElementById("sunlight").value,
+            fertilizingInterval: Number(
+              document.getElementById("fertilizingInterval").value,
+            ),
+            lastFertilized:
+              document.getElementById("lastFertilized").value || null,
+          };
+
+          try {
+            const response = await fetch(`/api/plants/${plantId}`, {
+              method: "PUT",
+              headers: {
+                "Content-Type": "application/json",
+                Authorization: `Bearer ${token}`,
+              },
+              body: JSON.stringify(careDetails),
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+              throw new Error(data.message || "Unable to save care details.");
+            }
+
+            document.getElementById("plantCareMessage").textContent =
+              "Plant care details saved successfully!";
+          } catch (error) {
+            document.getElementById("plantCareMessage").textContent =
+              error.message;
+          }
+        });
+
+      // Add a new plant
+      document
+        .getElementById("addPlantForm")
+        .addEventListener("submit", async (e) => {
+          e.preventDefault();
+
+          const token = localStorage.getItem("token");
+          const addPlantMessage = document.getElementById("addPlantMessage");
+
+          const nickname = document.getElementById("plantNickname").value;
+          const species = document.getElementById("plantSpecies").value;
+          const notes = document.getElementById("plantNotes").value;
+
+          try {
+            const response = await fetch("/api/plants", {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+                Authorization: `Bearer ${token}`,
+              },
+              body: JSON.stringify({ nickname, species, notes }),
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+              throw new Error(data.message || "Unable to save plant.");
+            }
+
+            addPlantMessage.textContent = "Plant saved successfully!";
+            addPlantMessage.style.color = "green";
+
+            document.getElementById("addPlantForm").reset();
+
+            await loadSavedPlants();
+          } catch (error) {
+            addPlantMessage.textContent = error.message;
+            addPlantMessage.style.color = "red";
+          }
+        });
+
+      // Update an existing plant
+      document
+        .getElementById("editPlantForm")
+        .addEventListener("submit", async (e) => {
+          e.preventDefault();
+
+          const plantId = document.getElementById("editPlantId").value;
+          const nickname = document
+            .getElementById("editPlantNickname")
+            .value.trim();
+          const species = document
+            .getElementById("editPlantSpecies")
+            .value.trim();
+          const notes = document.getElementById("editPlantNotes").value.trim();
+
+          const token = localStorage.getItem("token");
+          const message = document.getElementById("editPlantMessage");
+
+          try {
+            const response = await fetch(`/api/plants/${plantId}`, {
+              method: "PUT",
+              headers: {
+                "Content-Type": "application/json",
+                Authorization: `Bearer ${token}`,
+              },
+              body: JSON.stringify({ nickname, species, notes }),
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+              throw new Error(data.message || "Unable to update plant.");
+            }
+
+            message.textContent = "Plant updated successfully!";
+            message.style.color = "green";
+
+            await loadSavedPlants();
+
+            document.getElementById("editPlantSection").style.display = "none";
+            document.getElementById("editPlantForm").reset();
+          } catch (error) {
+            message.textContent = error.message;
+            message.style.color = "red";
+          }
+        });
+
+      // Cancel editing a plant
+      document
+        .getElementById("cancelEditButton")
+        .addEventListener("click", () => {
+          document.getElementById("editPlantSection").style.display = "none";
+
+          document.getElementById("editPlantForm").reset();
+
+          document.getElementById("editPlantMessage").textContent = "";
+        });
+
+      checkLoginStatus();
+
+      document.getElementById("logoutButton").addEventListener("click", () => {
+        localStorage.removeItem("token");
+
+        document.getElementById("appSection").style.display = "none";
+        document.getElementById("authSection").style.display = "block";
+
+        document.getElementById("loginForm").reset();
+
+        authMessage.textContent = "You have been logged out successfully.";
+        authMessage.style.color = "green";
+      });
+
       const imageInput = document.getElementById("imageInput");
       const imagePreview = document.getElementById("imagePreview");
       const uploadForm = document.getElementById("uploadForm");
@@ -266,6 +1365,17 @@
       uploadForm.addEventListener("submit", async (e) => {
         e.preventDefault();
         const formData = new FormData(e.target);
+
+        const plantId = document.getElementById("analysisPlantSelect").value;
+        const token = localStorage.getItem("token");
+
+        if (!plantId) {
+          resultDiv.textContent = "Please select a plant before analyzing.";
+          resultDiv.style.display = "block";
+          return;
+        }
+        formData.append("plantId", plantId);
+
         loadingDiv.style.display = "block";
         resultDiv.style.display = "none";
         resultDiv.textContent = "";
@@ -274,16 +1384,25 @@
         try {
           const response = await fetch("/analyze", {
             method: "POST",
+            headers: {
+              Authorization: `Bearer ${token}`,
+            },
             body: formData,
           });
+
           const data = await response.json();
           if (data.result) {
             analysisResult = data.result;
             analysisImage = data.image;
-            resultDiv.innerHTML =
-              "<h3>Analysis Result:</h3><p>" +
-              analysisResult.replace(/\n/g, "<br>") +
-              "</p>";
+            resultDiv.innerHTML = "";
+
+            const heading = document.createElement("h3");
+            heading.textContent = "Analysis Result:";
+
+            const paragraph = document.createElement("p");
+            paragraph.textContent = analysisResult;
+
+            resultDiv.append(heading, paragraph);
             resultDiv.style.display = "block";
             downloadButton.style.display = "block";
           } else if (data.error) {
